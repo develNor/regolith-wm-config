@@ -1,0 +1,16 @@
+########################################################################################
+# Outputs
+########################################################################################
+
+# The office desk: laptop on the left, then the two Dell U2421E, as GNOME arranges them
+# (~/.config/monitors.xml). Without positions sway lined the outputs up in exactly the
+# reverse order (2026-12-02). The outputs are named by make, model and serial because the
+# dock hands DP-3 and DP-4 to the two Dells in either order. Anywhere else (another monitor,
+# no monitor) sway places the outputs itself.
+#
+# The laptop panel is 3840x2400; scale 2 gives it the 1920x1200 logical size of the Dells,
+# so all three have the same height and line up at y 0.
+# Check: swaymsg -t get_outputs
+output "Samsung Display Corp. 0x4165 Unknown" scale 2 position 0 0
+output "Dell Inc. DELL U2421E CCM0YG3" position 1920 0
+output "Dell Inc. DELL U2421E 32M0YG3" position 3840 0
