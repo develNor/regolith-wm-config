@@ -103,9 +103,9 @@ bindsym $mod+Ctrl+s workspace number 29 S; exec ~/bin/is_workspace_empty && gnom
 bindsym $mod+Shift+Ctrl+s move container to workspace number 29 S; workspace number 29
 bindsym $mod+Shift+s exec gnome-control-center
 
-bindsym $mod+Ctrl+t workspace number 30 T; exec ~/bin/is_workspace_empty && gnome-terminal
+bindsym $mod+Ctrl+t workspace number 30 T; exec ~/bin/is_workspace_empty && ptyxis
 bindsym $mod+Shift+Ctrl+t move container to workspace number 30 T; workspace number 30
-bindsym $mod+Shift+t exec gnome-terminal
+bindsym $mod+Shift+t exec ptyxis
 
 bindsym $mod+Ctrl+u workspace number 31 U
 bindsym $mod+Shift+Ctrl+u move container to workspace number 31 U; workspace number 31
