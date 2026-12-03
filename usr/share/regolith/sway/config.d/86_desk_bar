@@ -1,0 +1,3 @@
+# Second, slim bar at the top of the Leitstand's screen (waybar, log: journalctl --user -t desk-bar).
+# `exec_always`: a reload restarts it, the script replaces its previous instance.
+exec_always ~/setup/general_ubuntu-setups/desktop-setup/config/regolith3/wayland/waybar-desk-bar
