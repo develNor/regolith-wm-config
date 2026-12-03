@@ -146,8 +146,8 @@ assign [title="Microsoft Teams"] workspace number 41 #
 bindsym $mod+Ctrl+numbersign workspace number 41 #; exec ~/bin/is_workspace_empty && gtk-launch ms_teams_fzi
 bindsym $mod+Shift+Ctrl+numbersign move container to workspace number 41 #; workspace number 41
 
-bindsym $mod+Ctrl+plus workspace number 42 +
-bindsym $mod+Shift+Ctrl+plus move container to workspace number 42 +; workspace number 42
+bindsym $mod+Ctrl+plus workspace number 42 *; exec ~/bin/is_workspace_empty && ~/bin/claude-window
+bindsym $mod+Shift+Ctrl+plus move container to workspace number 42 *; workspace number 42
 
 bindsym $mod+Ctrl+comma workspace number 43 ,
 bindsym $mod+Shift+Ctrl+comma move container to workspace number 43 ,; workspace number 43
