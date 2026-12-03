@@ -2,12 +2,13 @@
 # Startup routines
 ########################################################################################
 
-# Desktop daemons (ActivityWatch, workspace icons, workspace history) are systemd user units
-# (desktop-setup/config/systemd/user/desktop-*.service in general_ubuntu-setups): restart on
-# failure, log to the journal (`journalctl --user -f -u 'desktop-*'`, launcher background-terminal).
+# Desktop daemons (ActivityWatch, workspace icons, workspace history, notification actions) are
+# systemd user units (desktop-setup/config/systemd/user/desktop-*.service in
+# general_ubuntu-setups): restart on failure, log to the journal (`journalctl --user -f -u
+# 'desktop-*'`, launcher background-terminal).
 # They are started from here, not through WantedBy=graphical-session.target, because they need
 # the window manager's IPC socket (SWAYSOCK/I3SOCK) and ActivityWatch needs the tray the bar
 # builds; the socket exists only once the WM runs, and the user manager outlives a session, so
 # the variables are imported fresh and `restart` also replaces a daemon of the previous login.
 # The same lines work in the sway and in the i3 session (the variables that are unset are skipped).
-exec --no-startup-id systemctl --user import-environment SWAYSOCK I3SOCK DISPLAY WAYLAND_DISPLAY XAUTHORITY XDG_SESSION_TYPE XDG_CURRENT_DESKTOP && systemctl --user restart desktop-activitywatch.service desktop-workspace-icons.service desktop-workspace-history.service
+exec --no-startup-id systemctl --user import-environment SWAYSOCK I3SOCK DISPLAY WAYLAND_DISPLAY XAUTHORITY XDG_SESSION_TYPE XDG_CURRENT_DESKTOP && systemctl --user restart desktop-activitywatch.service desktop-workspace-icons.service desktop-workspace-history.service desktop-notification-actions.service
