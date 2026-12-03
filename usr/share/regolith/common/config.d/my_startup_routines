@@ -9,8 +9,9 @@
 #exec --no-startup-id ~/bin/background_detached_exec activity ~/bin/activitywatch
 exec --no-startup-id ~/bin/background_detached_exec aw ~/inst/activitywatch/aw-qt
 
-# exec --no-startup-id ~/bin/background_detached_exec workstyle "workstyle &> /tmp/workstyle.log"
-exec --no-startup-id bash -c "sleep 0.5 && ~/bin/background_detached_exec icons workstyle"
+# Workspace names with one glyph per window (general_ubuntu-setups:
+# desktop-setup/config/workspace-icons/README.md); it replaced workstyle.
+exec --no-startup-id bash -c "sleep 0.5 && ~/bin/background_detached_exec icons ~/setup/general_ubuntu-setups/desktop-setup/config/workspace-icons/workspace_icons.py"
 
 exec --no-startup-id bash -c "sleep 0.5 && ~/bin/background_detached_exec gpu ~/bin/monitor_gpu.py"
 
