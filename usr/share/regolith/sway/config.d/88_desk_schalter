@@ -1,0 +1,6 @@
+# Quick switch for sound output, microphone and Bluetooth (desk-schalter in general_ubuntu-setups,
+# config/regolith3/wayland; window-manager-26.04.md, "Desktop bar (waybar)"). The list opens in
+# ilia and is chosen with the keyboard. The bar's sound, microphone and Bluetooth modules open
+# their own section of the same list on a click.
+## Launch // Schalter: Ton, Mikrofon, Bluetooth // <> x ##
+bindsym $mod+x exec ~/setup/general_ubuntu-setups/desktop-setup/config/regolith3/wayland/desk-schalter

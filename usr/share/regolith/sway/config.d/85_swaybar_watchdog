@@ -1,3 +1,0 @@
-# Restart swaybar when it hangs or disappears (log: journalctl --user -t swaybar-watchdog).
-# `exec`, not `exec_always`: a reload must not start a second copy (the script also takes a lock).
-exec ~/setup/general_ubuntu-setups/desktop-setup/config/regolith3/wayland/swaybar-watchdog
