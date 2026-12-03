@@ -13,6 +13,4 @@ exec --no-startup-id ~/bin/background_detached_exec aw ~/inst/activitywatch/aw-q
 # desktop-setup/config/workspace-icons/README.md); it replaced workstyle.
 exec --no-startup-id bash -c "sleep 0.5 && ~/bin/background_detached_exec icons ~/setup/general_ubuntu-setups/desktop-setup/config/workspace-icons/workspace_icons.py"
 
-exec --no-startup-id bash -c "sleep 0.5 && ~/bin/background_detached_exec gpu ~/bin/monitor_gpu.py"
-
 exec --no-startup-id bash -c "sleep 0.5 && ~/bin/background_detached_exec ws-hist '~/setup/general_ubuntu-setups/desktop-setup/config/regolith3/i3-workspace-history-auto.sh'"
