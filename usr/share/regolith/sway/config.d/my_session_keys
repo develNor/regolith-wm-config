@@ -1,0 +1,10 @@
+###############################################################################
+# Session keys that the X11 session gets from gnome-settings-daemon
+###############################################################################
+
+# In X11, gsd-media-keys opens a terminal on Ctrl+Alt+t (dconf
+# org.gnome.settings-daemon.plugins.media-keys terminal). The sway session does
+# not run gsd-media-keys, so the key is bound here. It is sway only: in i3 a
+# second binding would open two terminals.
+## Launch // Terminal // <Ctrl><Alt> t ##
+bindsym Ctrl+Mod1+t exec ptyxis
