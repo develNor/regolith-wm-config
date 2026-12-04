@@ -2,6 +2,15 @@
 # Super+P shows it over any window and hides it again; desk-prompt remembers the window that had
 # the focus, so the prompt can propose its desk. The window is `local-page prompt`, a Chrome app
 # window under XWayland: sway knows it by its class. The app_id rule is for a native Wayland window.
+#
+# `border normal` gives it sway's title bar, the handle to drag it by: Chrome draws none for it
+# (the profile asks for the system title bar) and Regolith gives floating windows only the pixel
+# border. Regolith's `for_window [floating] border pixel` (/usr/share/regolith/sway/config.d/
+# 40_default-style) fires again when the window turns floating or changes its title, so the rules
+# with `floating` come after it and put the title bar back; desk-prompt sets it on every show.
+# Hidden and shown on the same screen, the window keeps the place it was dragged to.
 bindsym $mod+p exec ~/bin/desk-prompt
-for_window [class="local-page-prompt"] floating enable, sticky enable, resize set 1100 720, move position center
-for_window [app_id="local-page-prompt"] floating enable, sticky enable, resize set 1100 720, move position center
+for_window [class="local-page-prompt"] floating enable, sticky enable, border normal, resize set 1100 720, move position center
+for_window [app_id="local-page-prompt"] floating enable, sticky enable, border normal, resize set 1100 720, move position center
+for_window [class="local-page-prompt" floating] border normal
+for_window [app_id="local-page-prompt" floating] border normal
