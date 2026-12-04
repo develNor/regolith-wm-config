@@ -3,6 +3,12 @@
 # the focus, so the prompt can propose its desk. The window is `local-page prompt`, a Chrome app
 # window under XWayland: sway knows it by its class. The app_id rule is for a native Wayland window.
 #
+# The same window can also be tiled on workspace P: Super+Ctrl+P (common/config.d/my_workspaces,
+# from workspaces.json) runs `desk-prompt --workspace`, which tiles it there with
+# `floating disable, sticky disable`. The rules below float it once, at map: sway runs each
+# criterion at most once per window, so a tiled prompt stays tiled, and when Super+P brings it
+# back as overlay desk-prompt sets floating, sticky, size, place and title bar itself.
+#
 # `border normal` gives it sway's title bar, the handle to drag it by: Chrome draws none for it
 # (the profile asks for the system title bar) and Regolith gives floating windows only the pixel
 # border. Regolith's `for_window [floating] border pixel` (/usr/share/regolith/sway/config.d/

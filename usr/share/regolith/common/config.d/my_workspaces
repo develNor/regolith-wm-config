@@ -68,7 +68,8 @@ bindsym $mod+Shift+Ctrl+i move container to workspace number 19 I; workspace num
 bindsym $mod+Ctrl+j workspace number 20 J
 bindsym $mod+Shift+Ctrl+j move container to workspace number 20 J; workspace number 20
 
-bindsym $mod+Ctrl+k workspace number 21 K
+assign [title=KeePassXC] workspace number 21 K
+bindsym $mod+Ctrl+k workspace number 21 K; exec ~/bin/is_workspace_empty && keepassxc
 bindsym $mod+Shift+Ctrl+k move container to workspace number 21 K; workspace number 21
 
 assign [class=Zotero] workspace number 22 L
@@ -88,8 +89,7 @@ assign [title=LibreOffice] workspace number 25 O
 bindsym $mod+Ctrl+o workspace number 25 O
 bindsym $mod+Shift+Ctrl+o move container to workspace number 25 O; workspace number 25
 
-assign [title=KeePassXC] workspace number 26 P
-bindsym $mod+Ctrl+p workspace number 26 P; exec ~/bin/is_workspace_empty && keepassxc
+bindsym $mod+Ctrl+p workspace number 26 P; exec ~/bin/desk-prompt --workspace
 bindsym $mod+Shift+Ctrl+p move container to workspace number 26 P; workspace number 26
 
 bindsym $mod+Ctrl+q workspace number 27 Q
