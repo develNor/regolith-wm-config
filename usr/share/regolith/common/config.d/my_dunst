@@ -1,20 +1,21 @@
 ########################################################################################
 # dunst
 ########################################################################################
+# The keys act on the notification on screen: dunst shows one at a time, the newest
+# (general_ubuntu-setups desktop-setup/config/dunst/dunstrc), and its last line names them.
 
-## Notification // Close // <> m ##
+## Notification // Open (run its action) // <> , ##
+# hint: ,=comma. The action does not close it in dunst; the close makes it a click.
+bindsym $mod+comma exec --no-startup-id sh -c 'dunstctl action 0 && dunstctl close'
+
+## Notification // Close // <> m ##
 bindsym $mod+m exec --no-startup-id dunstctl close
 
-## Notification // Close all // <><Shift> m ##
+## Notification // Close all // <><Shift> m ##
 bindsym $mod+shift+m exec --no-startup-id dunstctl close-all
 
-## Notification // History // <> n ##
+## Notification // History // <> n ##
 bindsym $mod+n exec --no-startup-id dunstctl history-pop
 
-## Notification // Context // <> , ##
-# hint: ,=comma
-bindsym $mod+comma exec --no-startup-id dunstctl context
-
-## Notification // Action // <><Shift> ; ##
-# hint: ;=semicolon
-bindsym $mod+shift+semicolon exec --no-startup-id dunstctl action
+## Notification // Action menu // <><Shift> , ##
+bindsym $mod+shift+comma exec --no-startup-id dunstctl context
