@@ -9,8 +9,10 @@
 # 40_default-style) fires again when the window turns floating or changes its title, so the rules
 # with `floating` come after it and put the title bar back; desk-prompt sets it on every show.
 # Hidden and shown on the same screen, the window keeps the place it was dragged to.
+# `title_format "Prompt"`: the title bar names the window, not the page's title (the Leitstand's,
+# with its count of open cards, "(2) Leitstand").
 bindsym $mod+p exec ~/bin/desk-prompt
-for_window [class="local-page-prompt"] floating enable, sticky enable, border normal, resize set 1100 720, move position center
-for_window [app_id="local-page-prompt"] floating enable, sticky enable, border normal, resize set 1100 720, move position center
+for_window [class="local-page-prompt"] floating enable, sticky enable, border normal, title_format "Prompt", resize set 1100 720, move position center
+for_window [app_id="local-page-prompt"] floating enable, sticky enable, border normal, title_format "Prompt", resize set 1100 720, move position center
 for_window [class="local-page-prompt" floating] border normal
 for_window [app_id="local-page-prompt" floating] border normal
