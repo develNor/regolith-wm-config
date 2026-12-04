@@ -33,8 +33,8 @@ bindsym $mod+Shift+Ctrl+9 move container to workspace number 9 9; workspace numb
 bindsym $mod+Ctrl+0 workspace number 10 0
 bindsym $mod+Shift+Ctrl+0 move container to workspace number 10 0; workspace number 10
 
-assign [title=ActivityWatch] workspace number 11 A
-bindsym $mod+Ctrl+a workspace number 11 A; exec ~/bin/is_workspace_empty && gtk-launch activitywatch
+assign [class=local-page-agents] workspace number 11 A
+bindsym $mod+Ctrl+a workspace number 11 A; exec ~/bin/is_workspace_empty && ~/bin/local-page agents
 bindsym $mod+Shift+Ctrl+a move container to workspace number 11 A; workspace number 11
 
 bindsym $mod+Ctrl+b workspace number 12 B; exec ~/bin/is_workspace_empty && google-chrome
@@ -44,8 +44,9 @@ bindsym $mod+Shift+b exec google-chrome
 bindsym $mod+Ctrl+c workspace number 13 C; exec ~/bin/is_workspace_empty && gtk-launch mail
 bindsym $mod+Shift+Ctrl+c move container to workspace number 13 C; workspace number 13
 
-bindsym $mod+Ctrl+d workspace number 14 D
+bindsym $mod+Ctrl+d workspace number 14 D; exec ~/bin/is_workspace_empty && code
 bindsym $mod+Shift+Ctrl+d move container to workspace number 14 D; workspace number 14
+bindsym $mod+Shift+d exec code
 
 bindsym $mod+Ctrl+e workspace number 15 E; exec ~/bin/is_workspace_empty && gtk-launch mail
 bindsym $mod+Shift+Ctrl+e move container to workspace number 15 E; workspace number 15
@@ -61,8 +62,7 @@ bindsym $mod+Shift+Ctrl+g move container to workspace number 17 G; workspace num
 bindsym $mod+Ctrl+h workspace number 18 H
 bindsym $mod+Shift+Ctrl+h move container to workspace number 18 H; workspace number 18
 
-assign [title=Perplexity] workspace number 19 I
-bindsym $mod+Ctrl+i workspace number 19 I; exec ~/bin/is_workspace_empty && gtk-launch perplexity
+bindsym $mod+Ctrl+i workspace number 19 I
 bindsym $mod+Shift+Ctrl+i move container to workspace number 19 I; workspace number 19
 
 bindsym $mod+Ctrl+j workspace number 20 J
@@ -107,7 +107,8 @@ bindsym $mod+Ctrl+t workspace number 30 T; exec ~/bin/is_workspace_empty && ptyx
 bindsym $mod+Shift+Ctrl+t move container to workspace number 30 T; workspace number 30
 bindsym $mod+Shift+t exec ptyxis
 
-bindsym $mod+Ctrl+u workspace number 31 U
+assign [title=ActivityWatch] workspace number 31 U
+bindsym $mod+Ctrl+u workspace number 31 U; exec ~/bin/is_workspace_empty && gtk-launch activitywatch
 bindsym $mod+Shift+Ctrl+u move container to workspace number 31 U; workspace number 31
 
 assign [class=Zathura] workspace number 32 V
