@@ -65,6 +65,7 @@ bindsym $mod+Shift+Ctrl+h move container to workspace number 18:H; workspace num
 assign [class="^local-page-(?!agents$|prompt$)"] workspace number 19:I
 bindsym $mod+Ctrl+i workspace number 19:I; exec ~/bin/is_workspace_empty && ~/bin/local-page desks
 bindsym $mod+Shift+Ctrl+i move container to workspace number 19:I; workspace number 19
+bindsym $mod+Shift+i workspace number 19:I; exec ~/bin/local-page desks
 
 bindsym $mod+Ctrl+j workspace number 20:J
 bindsym $mod+Shift+Ctrl+j move container to workspace number 20:J; workspace number 20
