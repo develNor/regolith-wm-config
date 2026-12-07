@@ -1,0 +1,15 @@
+###############################################################################
+# Tab look (general_ubuntu-setups: desktop-setup/window-manager-26.04.md, "Tabs")
+###############################################################################
+
+# Tabbed workspaces (I, the desks) must show at a glance how many tabs are open and which one is
+# active. The colours are wm.client.* in desktop-setup/config/regolith3/Xresources: the focused
+# tab is red like the focused workspace in the bar, the tab shown while focus is elsewhere is
+# light grey, the others are dark. This partial adds the shape: every title bar gets a 2 px frame
+# in its border colour, so neighbouring tabs are separated by a visible line (with the stock 1 px
+# frame in the background colour the bar read as loose text). Centred titles and a little more
+# padding make each title a box rather than a label. The global prompt's title bar (87_desk_prompt)
+# is the only other title bar and gets the same look.
+titlebar_border_thickness 2
+titlebar_padding 10 5
+title_align center
