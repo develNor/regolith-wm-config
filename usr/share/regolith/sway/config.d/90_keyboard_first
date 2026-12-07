@@ -17,3 +17,19 @@ exec --no-startup-id systemctl --user import-environment SWAYSOCK WAYLAND_DISPLA
 bindsym $mod+y exec sh -c 'if [ -x "$HOME/.local/bin/wl-kbptr" ]; then "$HOME/.local/bin/wl-kbptr" -o modes=floating,click -o mode_floating.source=detect -o mode_click.button=left; else notify-send "Hint overlay" "wl-kbptr is not installed: run install_hint_overlay.sh"; fi'
 ## Navigate // Hint overlay: right click // <Super><Shift> y ##
 bindsym $mod+Shift+y exec sh -c 'if [ -x "$HOME/.local/bin/wl-kbptr" ]; then "$HOME/.local/bin/wl-kbptr" -o modes=floating,click -o mode_floating.source=detect -o mode_click.button=right; else notify-send "Hint overlay" "wl-kbptr is not installed: run install_hint_overlay.sh"; fi'
+
+# Shortcut sheet (general_ubuntu-setups: desktop-setup/shortcut-sheet.md): a searchable page of all shortcuts.
+#
+# Super+? is Super+Shift+ß on the German layout.  Regolith's own binding for the keybinding viewer
+# (20_ilia: `bindsym --to-code $mod+question`) resolves ? to the ß key without its Shift and so does
+# not fire on Super+?; this one does.  Super+Alt+? (Super+Alt+Shift+ß) opens the sheet at the section
+# of the focused application.  Super+Ctrl+Shift+ß is taken (carry a window to workspace ß).
+## Help // Shortcut sheet: all shortcuts // <Super><Shift> ß ##
+bindsym $mod+Shift+ssharp exec ~/bin/shortcut-sheet
+## Help // Shortcut sheet: this application // <Super><Alt><Shift> ß ##
+bindsym $mod+$alt+Shift+ssharp exec ~/bin/shortcut-sheet --app
+# A floating window of its own, centred; the title bar is the handle to drag it by (see 87_desk_prompt).
+# Chrome runs under XWayland, so sway knows it by class; the app_id rule is for a native Wayland window.
+for_window [class="shortcut-sheet"] floating enable, border normal, title_format "Tastenkürzel", resize set 1100 800, move position center
+for_window [app_id="shortcut-sheet"] floating enable, border normal, title_format "Tastenkürzel", resize set 1100 800, move position center
+for_window [class="shortcut-sheet" floating] border normal
