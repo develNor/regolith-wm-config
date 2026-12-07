@@ -1,0 +1,19 @@
+###############################################################################
+# Keyboard first (general_ubuntu-setups: desktop-setup/keyboard-first.md)
+###############################################################################
+
+# Click log: desktop-mouse-log.service records each mouse click with its window and, where the
+# accessibility tree tells, the element; `mouse-log report` sums it up for the periodic
+# "Maus-Nutzung verbessern" run. Sway only: it reads sway's IPC and libinput. The unit does
+# nothing until libinput-tools is installed (ExecCondition), see install_mouse_log_system.sh.
+exec --no-startup-id systemctl --user import-environment SWAYSOCK WAYLAND_DISPLAY XDG_CURRENT_DESKTOP && systemctl --user restart desktop-mouse-log.service
+
+# Hint overlay for every application (README, "Hint overlay"; install_hint_overlay.sh).
+# wl-kbptr finds clickable-looking regions in a screenshot of the screen, draws a label on
+# each, and clicks the one whose label is typed. Labels are home-row letters
+# (~/.config/wl-kbptr/config). Without the binary the key only shows a notice. Absolute path:
+# sway's PATH has no ~/.local/bin.
+## Navigate // Hint overlay: click // <Super> y ##
+bindsym $mod+y exec sh -c 'if [ -x "$HOME/.local/bin/wl-kbptr" ]; then "$HOME/.local/bin/wl-kbptr" -o modes=floating,click -o mode_floating.source=detect -o mode_click.button=left; else notify-send "Hint overlay" "wl-kbptr is not installed: run install_hint_overlay.sh"; fi'
+## Navigate // Hint overlay: right click // <Super><Shift> y ##
+bindsym $mod+Shift+y exec sh -c 'if [ -x "$HOME/.local/bin/wl-kbptr" ]; then "$HOME/.local/bin/wl-kbptr" -o modes=floating,click -o mode_floating.source=detect -o mode_click.button=right; else notify-send "Hint overlay" "wl-kbptr is not installed: run install_hint_overlay.sh"; fi'
