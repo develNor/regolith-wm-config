@@ -1,0 +1,8 @@
+###############################################################################
+# Work observation (general_ubuntu-setups: desktop-setup/work-observation.md)
+###############################################################################
+
+# Screen log: desktop-screen-log.service records what every output shows and every desktop
+# notification (app, summary, urgency, how it closed; never the body) as ActivityWatch events.
+# Sway only: it reads sway's IPC and the session bus.
+exec --no-startup-id systemctl --user import-environment SWAYSOCK WAYLAND_DISPLAY XDG_CURRENT_DESKTOP && systemctl --user restart desktop-screen-log.service
