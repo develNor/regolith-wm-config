@@ -68,7 +68,7 @@ bindsym $mod+$wm.binding.focus_toggle focus mode_toggle
 
 ## Modify // Window Layout Mode // <> s ##
 set_from_resource $wm.binding.layout_mode wm.binding.layout_mode s
-bindsym $mod+$wm.binding.layout_mode layout toggle tabbed stacking splith splitv
+bindsym $mod+$wm.binding.layout_mode layout toggle splith tabbed
 
 set_from_resource $wm.workspace.auto_back_and_forth wm.workspace.auto_back_and_forth no
 workspace_auto_back_and_forth $wm.workspace.auto_back_and_forth

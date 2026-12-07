@@ -39,14 +39,14 @@ bindsym $mod+Shift+Ctrl+a move container to workspace number 11:A; workspace num
 
 bindsym $mod+Ctrl+b workspace number 12:B; exec ~/bin/is_workspace_empty && google-chrome
 bindsym $mod+Shift+Ctrl+b move container to workspace number 12:B; workspace number 12
-bindsym $mod+Shift+b exec google-chrome
+bindsym $mod+Shift+b exec google-chrome --new-window
 
 bindsym $mod+Ctrl+c workspace number 13:C; exec ~/bin/is_workspace_empty && gtk-launch mail
 bindsym $mod+Shift+Ctrl+c move container to workspace number 13:C; workspace number 13
 
 bindsym $mod+Ctrl+d workspace number 14:D; exec ~/bin/is_workspace_empty && code
 bindsym $mod+Shift+Ctrl+d move container to workspace number 14:D; workspace number 14
-bindsym $mod+Shift+d exec code
+bindsym $mod+Shift+d exec code --new-window
 
 bindsym $mod+Ctrl+e workspace number 15:E; exec ~/bin/is_workspace_empty && gtk-launch mail
 bindsym $mod+Shift+Ctrl+e move container to workspace number 15:E; workspace number 15
@@ -99,6 +99,7 @@ bindsym $mod+Shift+Ctrl+q move container to workspace number 27:Q; workspace num
 assign [title=Okular] workspace number 28:R
 bindsym $mod+Ctrl+r workspace number 28:R; exec ~/bin/is_workspace_empty && flatpak run org.kde.okular
 bindsym $mod+Shift+Ctrl+r move container to workspace number 28:R; workspace number 28
+bindsym $mod+Shift+r exec flatpak run org.kde.okular
 
 bindsym $mod+Ctrl+s workspace number 29:S; exec ~/bin/is_workspace_empty && gnome-control-center
 bindsym $mod+Shift+Ctrl+s move container to workspace number 29:S; workspace number 29
@@ -106,7 +107,7 @@ bindsym $mod+Shift+s exec gnome-control-center
 
 bindsym $mod+Ctrl+t workspace number 30:T; exec ~/bin/is_workspace_empty && ptyxis
 bindsym $mod+Shift+Ctrl+t move container to workspace number 30:T; workspace number 30
-bindsym $mod+Shift+t exec ptyxis
+bindsym $mod+Shift+t exec ptyxis --new-window
 
 assign [title=ActivityWatch] workspace number 31:U
 bindsym $mod+Ctrl+u workspace number 31:U; exec ~/bin/is_workspace_empty && gtk-launch activitywatch
@@ -123,6 +124,7 @@ bindsym $mod+Shift+Ctrl+w move container to workspace number 33:W; workspace num
 
 bindsym $mod+Ctrl+x workspace number 34:X; exec ~/bin/is_workspace_empty && gtk-launch nvim
 bindsym $mod+Shift+Ctrl+x move container to workspace number 34:X; workspace number 34
+bindsym $mod+Shift+x exec ptyxis --new-window -x nvim
 
 assign [title="YouTube Music"] workspace number 35:Y
 bindsym $mod+Ctrl+y workspace number 35:Y; exec ~/bin/is_workspace_empty && gtk-launch youtube-music
