@@ -23,10 +23,11 @@ bindsym $mod+Shift+y exec sh -c 'if [ -x "$HOME/.local/bin/wl-kbptr" ]; then "$H
 # Both keys are the physical key right of 0 (ß, with Shift ?; Martin calls it the ß-key).
 # Super+ß-key is the keysym ssharp.  Super+Shift+ß-key replaces Regolith's keybinding viewer: 20_ilia
 # binds `--to-code $mod+question`, sway cannot turn ? into a key code (it sits on the Shift level;
-# `sway --validate -d` logs "Unable to translate bindsym into bindcode"), so that binding stays the
-# keysym ? and fires on Super+Shift+ß-key.  The identical line here is read later and overwrites it
-# ("Overwriting binding" in the log).  The sheet lists every `##` comment the viewer showed, plus
-# workspaces, desks and programs.  Super+Ctrl(+Shift)+ß-key stays workspace ß.
+# `sway --validate -d` logs "Unable to translate bindsym into bindcode"), so that binding is the keysym
+# ? and fires on Super+Shift+ß-key.  Xresources parks the viewer on Mod3 (wm.binding.help), so the line
+# below binds a free chord; overwriting the viewer's binding would raise the swaynag bar on every
+# reload.  The sheet lists every `##` comment the viewer showed, plus workspaces, desks and programs.
+# Super+Ctrl(+Shift)+ß-key stays workspace ß.
 ## Help // Shortcut sheet: all shortcuts // <Super> ß ##
 bindsym $mod+ssharp exec ~/bin/shortcut-sheet
 ## Help // Shortcut sheet: this application // <Super><Shift> ß ##
