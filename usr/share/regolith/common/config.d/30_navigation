@@ -2,56 +2,37 @@
 # Window and Workspace Navigation
 ###############################################################################
 
-## Navigate // Relative Parent // <> a ##/
+# The key language (general_ubuntu-setups: desktop-setup/tastensprache.json): Super alone moves the
+# focus. H, J, K, L address the windows of this workspace, the arrows the workspaces across the
+# monitors. Super+Alt moves things (sway/config.d/my_window_keys), Super+Ctrl addresses workspaces
+# by letter (my_workspaces).
+
+## Navigate // Relative Parent // <> a ##/
 set_from_resource $wm.binding.focus_parent wm.binding.focus_parent a
 bindsym $mod+$wm.binding.focus_parent focus parent
 
-## Navigate // Relative Child // <> z ##/
+## Navigate // Relative Child // <> z ##/
 set_from_resource $wm.binding.focus_child wm.binding.focus_child z
 bindsym $mod+$wm.binding.focus_child focus child
 
-## Navigate // Relative Window // <> ↑ ↓ ← → ##
-bindsym $mod+Left focus left
-bindsym $mod+Down focus down
-bindsym $mod+Up focus up
-bindsym $mod+Right focus right
-
-## Navigate // Relative Window // <> k j h l ##
+## Navigate // Relative Window // <> k j h l ##
 bindsym $mod+$wm.binding.left focus left
 bindsym $mod+$wm.binding.down focus down
 bindsym $mod+$wm.binding.up focus up
 bindsym $mod+$wm.binding.right focus right
 
-set $i3_workspace_history_auto ~/setup/general_ubuntu-setups/desktop-setup/config/regolith3/i3-workspace-history-auto.sh
+## Navigate // Workspace on the monitor in that direction // <> ↑ ↓ ← → ##
+bindsym $mod+Left focus output left
+bindsym $mod+Down focus output down
+bindsym $mod+Up focus output up
+bindsym $mod+Right focus output right
 
-## Navigate // Next Workspace (by history) // <><Shift> Tab ##
-set_from_resource $wm.binding.ws_next wm.binding.ws_next Shift+Tab
-bindsym $mod+$wm.binding.ws_next exec $i3_workspace_history_auto -mode=forward
+# The previously focused window, also on another workspace, like Alt+Tab. i3-swap-focus (started by
+# Regolith's 40_i3-swap-focus, which binds the same on Super+.) keeps the last two focused windows
+# and focuses the other one on SIGUSR1.
+## Navigate // Last focused window, also on another workspace // <> Tab ##
+bindsym $mod+Tab exec --no-startup-id pkill -USR1 -F "${XDG_RUNTIME_DIR}/swap_focus.pid"
 
-## Navigate // Next Workspace (by ws-number) // <><Alt> → ##
-set_from_resource $wm.binding.ws_next2 wm.binding.ws_next2 Right
-bindsym $mod+$alt+$wm.binding.ws_next2 workspace next
-
-## Navigate // Workspace to the right on Output // <><Ctrl> Tab ##
-set_from_resource $wm.binding.ws_next_on_output wm.binding.ws_next_on_output Ctrl+Tab
-bindsym $mod+$wm.binding.ws_next_on_output workspace next_on_output
-
-## Navigate // Previous Workspace (by history) // <> Tab ##
-set_from_resource $wm.binding.ws_prev wm.binding.ws_prev Tab
-bindsym $mod+$wm.binding.ws_prev exec $i3_workspace_history_auto -mode=back
-
-## Navigate // Previous Workspace (by ws-number) // <><Alt> ← ##
-set_from_resource $wm.binding.ws_prev2 wm.binding.ws_prev2 Left
-bindsym $mod+$alt+$wm.binding.ws_prev2 workspace prev
-
-## Navigate // Workspace to the left on Output // <><Ctrl><Shift> Tab ##
-set_from_resource $wm.binding.ws_prev_on_output wm.binding.ws_prev_on_output Ctrl+Shift+Tab
-bindsym $mod+$wm.binding.ws_prev_on_output workspace prev_on_output
-
-## Navigate // Workspace Back and Forth // <><Alt> Tab ##
-set_from_resource $wm.binding.ws_back_and_forth wm.binding.ws_back_and_forth Tab
-bindsym $mod+$alt+$wm.binding.ws_back_and_forth workspace back_and_forth
-
-## Navigate // Scratchpad // <> ä ##
+## Navigate // Scratchpad // <> ä ##
 set_from_resource $wm.binding.scratchpad wm.binding.scratchpad adiaeresis
 bindsym $mod+$wm.binding.scratchpad scratchpad show

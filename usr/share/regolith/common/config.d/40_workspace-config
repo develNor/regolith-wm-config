@@ -2,41 +2,9 @@
 # Window and Workspace Configuration
 ###############################################################################
 
-## Modify // Window Position // <><Shift> ↑ ↓ ← → ##
-bindsym $mod+Shift+Left move left
-bindsym $mod+Shift+Down move down
-bindsym $mod+Shift+Up move up
-bindsym $mod+Shift+Right move right
-
-## Modify // Window Position // <><Shift> k j h l ##
-set_from_resource $wm.binding.move_left wm.binding.move_left Shift+h
-set_from_resource $wm.binding.move_right wm.binding.move_right Shift+l
-set_from_resource $wm.binding.move_up wm.binding.move_up Shift+k
-set_from_resource $wm.binding.move_down wm.binding.move_down Shift+j
-bindsym $mod+$wm.binding.move_left move left
-bindsym $mod+$wm.binding.move_down move down
-bindsym $mod+$wm.binding.move_up move up
-bindsym $mod+$wm.binding.move_right move right
-
-## Modify // Containing Workspace // <><Ctrl><Shift> ↑ ↓ ← → ##
-set_from_resource $wm.binding.move_workspace_output_left wm.binding.move_workspace_output_left Ctrl+Shift+Left
-set_from_resource $wm.binding.move_workspace_output_right wm.binding.move_workspace_output_right Ctrl+Shift+Right
-set_from_resource $wm.binding.move_workspace_output_up wm.binding.move_workspace_output_up Ctrl+Shift+Up
-set_from_resource $wm.binding.move_workspace_output_down wm.binding.move_workspace_output_down Ctrl+Shift+Down
-bindsym $mod+$wm.binding.move_workspace_output_left move workspace to output left
-bindsym $mod+$wm.binding.move_workspace_output_right move workspace to output right
-bindsym $mod+$wm.binding.move_workspace_output_up move workspace to output up
-bindsym $mod+$wm.binding.move_workspace_output_down move workspace to output down
-
-## Modify // Containing Workspace // <><Ctrl><Alt> k j h l ##
-set_from_resource $wm.binding.take_left wm.binding.take_left Ctrl+Mod1+h
-set_from_resource $wm.binding.take_right wm.binding.take_right Ctrl+Mod1+l
-set_from_resource $wm.binding.take_up wm.binding.take_up Ctrl+Mod1+k
-set_from_resource $wm.binding.take_down wm.binding.take_down Ctrl+Mod1+j
-bindsym $mod+$wm.binding.take_left move workspace to output left
-bindsym $mod+$wm.binding.take_down move workspace to output down
-bindsym $mod+$wm.binding.take_up move workspace to output up
-bindsym $mod+$wm.binding.take_right move workspace to output right
+# Moving a window (Super+Alt+H/J/K/L) and a workspace to another monitor (Super+Alt+arrows) are
+# in sway/config.d/my_window_keys: the window move needs a sway helper, and every Alt key there
+# has its AltGr twin, which i3 cannot bind.
 
 ## Modify // Vertical Window Orientation // <> v ##
 set_from_resource $wm.binding.split_v wm.binding.split_v v
@@ -70,7 +38,8 @@ bindsym $mod+$wm.binding.focus_toggle focus mode_toggle
 set_from_resource $wm.binding.layout_mode wm.binding.layout_mode s
 bindsym $mod+$wm.binding.layout_mode layout toggle splith tabbed
 
-set_from_resource $wm.workspace.auto_back_and_forth wm.workspace.auto_back_and_forth no
+# The key of the workspace you are on leads back to the previous one (Super+Ctrl+<letter> twice).
+set_from_resource $wm.workspace.auto_back_and_forth wm.workspace.auto_back_and_forth yes
 workspace_auto_back_and_forth $wm.workspace.auto_back_and_forth
 
 # Use Mouse+$mod to drag floating windows to their wanted position

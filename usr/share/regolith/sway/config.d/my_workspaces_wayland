@@ -2,3 +2,103 @@
 # the window rules with an app_id, which i3 does not know. The rest is common/config.d/my_workspaces.
 assign [app_id="^chrome-chatgpt[.]com__"] workspace number 17:G
 assign [app_id="^chrome-claude[.]ai__"] workspace number 42:*
+
+# AltGr twins of Super+Ctrl+Alt+<key> (common/config.d/my_misc).
+bindsym --to-code $mod+Ctrl+Mod5+1 move container to workspace number 1:1; workspace --no-auto-back-and-forth number 1
+bindsym --to-code $mod+Ctrl+Mod5+2 move container to workspace number 2:2; workspace --no-auto-back-and-forth number 2
+bindsym --to-code $mod+Ctrl+Mod5+3 move container to workspace number 3:3; workspace --no-auto-back-and-forth number 3
+bindsym --to-code $mod+Ctrl+Mod5+4 move container to workspace number 4:4; workspace --no-auto-back-and-forth number 4
+bindsym --to-code $mod+Ctrl+Mod5+5 move container to workspace number 5:5; workspace --no-auto-back-and-forth number 5
+bindsym --to-code $mod+Ctrl+Mod5+6 move container to workspace number 6:6; workspace --no-auto-back-and-forth number 6
+bindsym --to-code $mod+Ctrl+Mod5+7 move container to workspace number 7:7; workspace --no-auto-back-and-forth number 7
+bindsym --to-code $mod+Ctrl+Mod5+8 move container to workspace number 8:8; workspace --no-auto-back-and-forth number 8
+bindsym --to-code $mod+Ctrl+Mod5+9 move container to workspace number 9:9; workspace --no-auto-back-and-forth number 9
+bindsym --to-code $mod+Ctrl+Mod5+0 move container to workspace number 10:0; workspace --no-auto-back-and-forth number 10
+bindsym --to-code $mod+Ctrl+Mod5+a move container to workspace number 11:A; workspace --no-auto-back-and-forth number 11
+bindsym --to-code $mod+Ctrl+Mod5+b move container to workspace number 12:B; workspace --no-auto-back-and-forth number 12
+bindsym --to-code $mod+Ctrl+Mod5+c move container to workspace number 13:C; workspace --no-auto-back-and-forth number 13
+bindsym --to-code $mod+Ctrl+Mod5+d move container to workspace number 14:D; workspace --no-auto-back-and-forth number 14
+bindsym --to-code $mod+Ctrl+Mod5+e move container to workspace number 15:E; workspace --no-auto-back-and-forth number 15
+bindsym --to-code $mod+Ctrl+Mod5+f move container to workspace number 16:F; workspace --no-auto-back-and-forth number 16
+bindsym --to-code $mod+Ctrl+Mod5+g move container to workspace number 17:G; workspace --no-auto-back-and-forth number 17
+bindsym --to-code $mod+Ctrl+Mod5+h move container to workspace number 18:H; workspace --no-auto-back-and-forth number 18
+bindsym --to-code $mod+Ctrl+Mod5+i move container to workspace number 19:I; workspace --no-auto-back-and-forth number 19
+bindsym --to-code $mod+Ctrl+Mod5+j move container to workspace number 20:J; workspace --no-auto-back-and-forth number 20
+bindsym --to-code $mod+Ctrl+Mod5+k move container to workspace number 21:K; workspace --no-auto-back-and-forth number 21
+bindsym --to-code $mod+Ctrl+Mod5+l move container to workspace number 22:L; workspace --no-auto-back-and-forth number 22
+bindsym --to-code $mod+Ctrl+Mod5+m move container to workspace number 23:M; workspace --no-auto-back-and-forth number 23
+bindsym --to-code $mod+Ctrl+Mod5+n move container to workspace number 24:N; workspace --no-auto-back-and-forth number 24
+bindsym --to-code $mod+Ctrl+Mod5+o move container to workspace number 25:O; workspace --no-auto-back-and-forth number 25
+bindsym --to-code $mod+Ctrl+Mod5+p move container to workspace number 26:P; workspace --no-auto-back-and-forth number 26
+bindsym --to-code $mod+Ctrl+Mod5+q move container to workspace number 27:Q; workspace --no-auto-back-and-forth number 27
+bindsym --to-code $mod+Ctrl+Mod5+r move container to workspace number 28:R; workspace --no-auto-back-and-forth number 28
+bindsym --to-code $mod+Ctrl+Mod5+s move container to workspace number 29:S; workspace --no-auto-back-and-forth number 29
+bindsym --to-code $mod+Ctrl+Mod5+t move container to workspace number 30:T; workspace --no-auto-back-and-forth number 30
+bindsym --to-code $mod+Ctrl+Mod5+u move container to workspace number 31:U; workspace --no-auto-back-and-forth number 31
+bindsym --to-code $mod+Ctrl+Mod5+v move container to workspace number 32:V; workspace --no-auto-back-and-forth number 32
+bindsym --to-code $mod+Ctrl+Mod5+w move container to workspace number 33:W; workspace --no-auto-back-and-forth number 33
+bindsym --to-code $mod+Ctrl+Mod5+x move container to workspace number 34:X; workspace --no-auto-back-and-forth number 34
+bindsym --to-code $mod+Ctrl+Mod5+y move container to workspace number 35:Y; workspace --no-auto-back-and-forth number 35
+bindsym --to-code $mod+Ctrl+Mod5+z move container to workspace number 36:Z; workspace --no-auto-back-and-forth number 36
+bindsym --to-code $mod+Ctrl+Mod5+adiaeresis move container to workspace number 37:Ä; workspace --no-auto-back-and-forth number 37
+bindsym --to-code $mod+Ctrl+Mod5+odiaeresis move container to workspace number 38:Ö; workspace --no-auto-back-and-forth number 38
+bindsym --to-code $mod+Ctrl+Mod5+udiaeresis move container to workspace number 39:Ü; workspace --no-auto-back-and-forth number 39
+bindsym --to-code $mod+Ctrl+Mod5+ssharp move container to workspace number 40:ß; workspace --no-auto-back-and-forth number 40
+bindsym --to-code $mod+Ctrl+Mod5+numbersign move container to workspace number 41:#; workspace --no-auto-back-and-forth number 41
+bindsym --to-code $mod+Ctrl+Mod5+plus move container to workspace number 42:*; workspace --no-auto-back-and-forth number 42
+bindsym --to-code $mod+Ctrl+Mod5+comma move container to workspace number 43:,; workspace --no-auto-back-and-forth number 43
+bindsym --to-code $mod+Ctrl+Mod5+minus move container to workspace number 44:-; workspace --no-auto-back-and-forth number 44
+bindsym --to-code $mod+Ctrl+Mod5+period move container to workspace number 45:.; workspace --no-auto-back-and-forth number 45
+bindsym --to-code $mod+Ctrl+Mod5+less move container to workspace number 46:<; workspace --no-auto-back-and-forth number 46
+bindsym --to-code $mod+Ctrl+Mod5+asciicircum move container to workspace number 47:^; workspace --no-auto-back-and-forth number 47
+bindsym --to-code $mod+Ctrl+Mod5+acute move container to workspace number 48:´; workspace --no-auto-back-and-forth number 48
+
+## Navigate // Bring Workspace 1-10, A-Z, ... to this monitor // <><Ctrl><Shift> 0..9, A..Z, ... ##
+bindsym $mod+Ctrl+Shift+1 exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '1:1'
+bindsym $mod+Ctrl+Shift+2 exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '2:2'
+bindsym $mod+Ctrl+Shift+3 exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '3:3'
+bindsym $mod+Ctrl+Shift+4 exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '4:4'
+bindsym $mod+Ctrl+Shift+5 exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '5:5'
+bindsym $mod+Ctrl+Shift+6 exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '6:6'
+bindsym $mod+Ctrl+Shift+7 exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '7:7'
+bindsym $mod+Ctrl+Shift+8 exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '8:8'
+bindsym $mod+Ctrl+Shift+9 exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '9:9'
+bindsym $mod+Ctrl+Shift+0 exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '10:0'
+bindsym $mod+Ctrl+Shift+a exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '11:A' --if-empty ~/bin/local-page agents
+bindsym $mod+Ctrl+Shift+b exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '12:B' --if-empty google-chrome
+bindsym $mod+Ctrl+Shift+c exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '13:C' --if-empty gtk-launch calendar
+bindsym $mod+Ctrl+Shift+d exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '14:D' --if-empty code
+bindsym $mod+Ctrl+Shift+e exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '15:E' --if-empty gtk-launch mail
+bindsym $mod+Ctrl+Shift+f exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '16:F' --if-empty nautilus --new-window
+bindsym $mod+Ctrl+Shift+g exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '17:G' --if-empty gtk-launch chatgpt-web
+bindsym $mod+Ctrl+Shift+h exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '18:H'
+bindsym $mod+Ctrl+Shift+i exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '19:I' --if-empty ~/bin/local-page desks
+bindsym $mod+Ctrl+Shift+j exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '20:J'
+bindsym $mod+Ctrl+Shift+k exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '21:K' --if-empty keepassxc
+bindsym $mod+Ctrl+Shift+l exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '22:L' --if-empty gtk-launch zotero
+bindsym $mod+Ctrl+Shift+m exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '23:M' --if-empty element-desktop
+bindsym $mod+Ctrl+Shift+n exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '24:N' --if-empty obsidian
+bindsym $mod+Ctrl+Shift+o exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '25:O'
+bindsym $mod+Ctrl+Shift+p exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '26:P' --always ~/bin/desk-prompt --workspace
+bindsym $mod+Ctrl+Shift+q exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '27:Q'
+bindsym $mod+Ctrl+Shift+r exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '28:R' --if-empty flatpak run org.kde.okular
+bindsym $mod+Ctrl+Shift+s exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '29:S' --if-empty gnome-control-center
+bindsym $mod+Ctrl+Shift+t exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '30:T' --if-empty ptyxis
+bindsym $mod+Ctrl+Shift+u exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '31:U' --if-empty gtk-launch activitywatch
+bindsym $mod+Ctrl+Shift+v exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '32:V'
+bindsym $mod+Ctrl+Shift+w exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '33:W' --if-empty gtk-launch windows
+bindsym $mod+Ctrl+Shift+x exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '34:X' --if-empty gtk-launch nvim
+bindsym $mod+Ctrl+Shift+y exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '35:Y' --if-empty gtk-launch youtube-music
+bindsym $mod+Ctrl+Shift+z exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '36:Z' --if-empty gtk-launch lichtblick_debug
+bindsym $mod+Ctrl+Shift+adiaeresis exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '37:Ä'
+bindsym $mod+Ctrl+Shift+odiaeresis exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '38:Ö'
+bindsym $mod+Ctrl+Shift+udiaeresis exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '39:Ü'
+bindsym $mod+Ctrl+Shift+ssharp exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '40:ß'
+bindsym $mod+Ctrl+Shift+numbersign exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '41:#' --if-empty gtk-launch ms_teams_fzi
+bindsym $mod+Ctrl+Shift+plus exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '42:*' --if-empty ~/bin/claude-window
+bindsym $mod+Ctrl+Shift+comma exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '43:,'
+bindsym $mod+Ctrl+Shift+minus exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '44:-'
+bindsym $mod+Ctrl+Shift+period exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '45:.'
+bindsym $mod+Ctrl+Shift+less exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '46:<'
+bindsym $mod+Ctrl+Shift+asciicircum exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '47:^'
+bindsym $mod+Ctrl+Shift+acute exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '48:´'

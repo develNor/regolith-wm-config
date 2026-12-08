@@ -8,16 +8,11 @@ set $laptop_monitor eDP-1
 for_window [title="^Floating.*"] floating enable
 for_window [title="^Live Caption.*"] floating enable
 
-# Unused:
-#   Add AltGr Keybinds
-#   - Per regolith default AltGr has no keybindings
-#   - It is tricky to use some Commands with Alt involved because only the left hand can reach Alt
-#   => make it possible to reach "Alt" with right hand by adding analougus keybindings to AltGr
-#   AltGr (keysym ISO_Level3_Shift)
-#   set $altgr Mod5
+# AltGr keys: every own key with Alt (Mod1) has a twin with AltGr (Mod5), so the right thumb can
+# take Alt while the left hand holds Super and Ctrl. AltGr is a level of its own in the German
+# layout (AltGr+q gives @), so the twins bind the key itself (bindsym --to-code) instead of the
+# symbol. i3 knows no --to-code, so the twins live in sway-only partials, next to their key
+# (sway/config.d/my_window_keys, my_session_keys, my_workspaces_wayland); a test in
+# general_ubuntu-setups (desktop-setup/tests/test_altgr_twins.py) fails when one is missing.
 
-# Record Screen
-## Session // Screenrecording: Rectangle // <><Alt>. ##
-bindsym $mod+Mod1+period exec gtk-launch record_screen_rectangle
-## Session // Screenrecording: Monitor // <><Alt><Shift>. ##
-bindsym $mod+Mod1+Shift+period exec gtk-launch record_screen_monitor
+# Screen recording (rectangle, monitor) is an item of the Super+X menu (desk-schalter).

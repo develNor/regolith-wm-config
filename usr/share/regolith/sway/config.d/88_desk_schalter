@@ -1,6 +1,9 @@
-# Quick switch for sound output, microphone and Bluetooth (desk-schalter in general_ubuntu-setups,
-# config/regolith3/wayland; window-manager-26.04.md, "Desktop bar (waybar)"). The list opens in
-# ilia and is chosen with the keyboard. The bar's sound, microphone and Bluetooth modules open
-# their own section of the same list on a click.
-## Launch // Schalter: Ton, Mikrofon, Bluetooth // <> x ##
+# The menu for what is rare (desk-schalter in general_ubuntu-setups, config/regolith3/wayland;
+# window-manager-26.04.md, "Desktop bar (waybar)"): sound output, microphone and Bluetooth, and the
+# system actions that have no key of their own (night light, stay awake, look, keyboard layout,
+# screen recording, reload sway, all notifications, a notification's action menu, terminate a
+# window, file search and the other launcher modes; desktop-setup/tastensprache.json). The list
+# opens in ilia and is chosen with the keyboard. The bar's sound, microphone and Bluetooth modules
+# open their own section of the same list on a click.
+## Launch // Menu: sound, Bluetooth, night light, recording, reload, ... // <> x ##
 bindsym $mod+x exec ~/setup/general_ubuntu-setups/desktop-setup/config/regolith3/wayland/desk-schalter

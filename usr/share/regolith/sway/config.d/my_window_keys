@@ -1,0 +1,47 @@
+###############################################################################
+# Window keys of the key language (general_ubuntu-setups: desktop-setup/tastensprache.json)
+###############################################################################
+
+# Super alone goes, Super+Alt moves. H, J, K, L address the windows of this workspace, the arrows
+# the workspaces across the monitors (focus: common/config.d/30_navigation). The windows of a
+# workspace are numbered like tabs in Chrome: Super+1..9 focuses the n-th, and the title of a tab
+# shows its number (desktop-workspace-tabs.service, config/bin/workspace-tabs).
+#
+# Sway only: the helpers read sway's tree, and every Alt key is followed by its AltGr twin
+# (bindsym --to-code with Mod5, see common/config.d/my_misc), which i3 cannot bind. A twin must
+# follow its key directly: the shortcut sheet then counts it as a variant of the same entry.
+
+set $desktop_bin ~/setup/general_ubuntu-setups/desktop-setup/config/bin
+
+# Sway's own `move left` leaves the workspace at its edge for the neighbouring monitor;
+# move-in-workspace runs it only when the window stays on its workspace.
+## Modify // Move window within this workspace (stops at the edge) // <><Alt> k j h l ##
+bindsym $mod+Mod1+h exec --no-startup-id $desktop_bin/move-in-workspace left
+bindsym --to-code $mod+Mod5+h exec --no-startup-id $desktop_bin/move-in-workspace left
+bindsym $mod+Mod1+j exec --no-startup-id $desktop_bin/move-in-workspace down
+bindsym --to-code $mod+Mod5+j exec --no-startup-id $desktop_bin/move-in-workspace down
+bindsym $mod+Mod1+k exec --no-startup-id $desktop_bin/move-in-workspace up
+bindsym --to-code $mod+Mod5+k exec --no-startup-id $desktop_bin/move-in-workspace up
+bindsym $mod+Mod1+l exec --no-startup-id $desktop_bin/move-in-workspace right
+bindsym --to-code $mod+Mod5+l exec --no-startup-id $desktop_bin/move-in-workspace right
+
+## Modify // This workspace to the monitor in that direction // <><Alt> ↑ ↓ ← → ##
+bindsym $mod+Mod1+Left move workspace to output left
+bindsym --to-code $mod+Mod5+Left move workspace to output left
+bindsym $mod+Mod1+Down move workspace to output down
+bindsym --to-code $mod+Mod5+Down move workspace to output down
+bindsym $mod+Mod1+Up move workspace to output up
+bindsym --to-code $mod+Mod5+Up move workspace to output up
+bindsym $mod+Mod1+Right move workspace to output right
+bindsym --to-code $mod+Mod5+Right move workspace to output right
+
+## Navigate // Window 1..9 of this workspace (its number is in the tab title) // <> 1..9 ##
+bindsym $mod+1 exec --no-startup-id $desktop_bin/workspace-tabs --focus 1
+bindsym $mod+2 exec --no-startup-id $desktop_bin/workspace-tabs --focus 2
+bindsym $mod+3 exec --no-startup-id $desktop_bin/workspace-tabs --focus 3
+bindsym $mod+4 exec --no-startup-id $desktop_bin/workspace-tabs --focus 4
+bindsym $mod+5 exec --no-startup-id $desktop_bin/workspace-tabs --focus 5
+bindsym $mod+6 exec --no-startup-id $desktop_bin/workspace-tabs --focus 6
+bindsym $mod+7 exec --no-startup-id $desktop_bin/workspace-tabs --focus 7
+bindsym $mod+8 exec --no-startup-id $desktop_bin/workspace-tabs --focus 8
+bindsym $mod+9 exec --no-startup-id $desktop_bin/workspace-tabs --focus 9

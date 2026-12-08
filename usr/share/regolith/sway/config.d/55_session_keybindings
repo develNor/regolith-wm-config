@@ -9,13 +9,9 @@ exec_always swaymsg -t send_tick '{"status": "reload_done"}'
 set_from_resource $wm.binding.exit_app wm.binding.exit_app q
 bindsym $mod+$wm.binding.exit_app [con_id="__focused__"] kill
 
-## Session // Terminate App // <><Shift> q ##
-set_from_resource $wm.binding.kill_app wm.binding.kill_app q
-bindsym $mod+Shift+$wm.binding.kill_app [con_id="__focused__"] exec --no-startup-id kill -9 $(swaymsg -t get_tree | jq '.. | select(.focused? == true) | .pid // empty')
-
-## Session // Reload Sway Config // <><Shift> c ##
-set_from_resource $wm.binding.reload wm.binding.reload Shift+c
-bindsym $mod+$wm.binding.reload exec $send_reload_pending_tick && swaymsg reload
+# Terminate App (kill -9) and Reload Sway Config are items of the Super+X menu (desk-schalter in
+# general_ubuntu-setups): Super+Shift only brings a program here (desktop-setup/tastensprache.json).
+# The menu sends the same reload_pending tick before the reload.
 
 ## Session // Refresh Session // <><Shift> r ##
 set_from_resource $wm.binding.refresh wm.binding.refresh Shift+r

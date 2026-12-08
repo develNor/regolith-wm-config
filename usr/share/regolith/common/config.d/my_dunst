@@ -11,11 +11,8 @@ bindsym $mod+comma exec --no-startup-id sh -c 'dunstctl action 0 && dunstctl clo
 ## Notification // Close // <> m ##
 bindsym $mod+m exec --no-startup-id dunstctl close
 
-## Notification // Close all // <><Shift> m ##
-bindsym $mod+shift+m exec --no-startup-id dunstctl close-all
-
 ## Notification // History // <> n ##
 bindsym $mod+n exec --no-startup-id dunstctl history-pop
 
-## Notification // Action menu // <><Shift> , ##
-bindsym $mod+shift+comma exec --no-startup-id dunstctl context
+# Close all and the action menu of a notification are items of the Super+X menu (desk-schalter):
+# Super+Shift only brings a program here (desktop-setup/tastensprache.json).

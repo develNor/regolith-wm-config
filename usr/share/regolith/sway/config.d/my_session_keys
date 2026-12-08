@@ -5,6 +5,7 @@
 # In X11, gsd-media-keys opens a terminal on Ctrl+Alt+t (dconf
 # org.gnome.settings-daemon.plugins.media-keys terminal). The sway session does
 # not run gsd-media-keys, so the key is bound here. It is sway only: in i3 a
-# second binding would open two terminals.
+# second binding would open two terminals. The second line is the AltGr twin (common/config.d/my_misc).
 ## Launch // Terminal // <Ctrl><Alt> t ##
 bindsym Ctrl+Mod1+t exec ptyxis
+bindsym --to-code Ctrl+Mod5+t exec ptyxis
