@@ -56,7 +56,7 @@ bindsym $mod+Shift+Ctrl+f move container to workspace number 16:F; workspace num
 bindsym $mod+Shift+f exec nautilus --new-window
 
 assign [title=ChatGPT] workspace number 17:G
-bindsym $mod+Ctrl+g workspace number 17:G; exec ~/bin/is_workspace_empty && gtk-launch chatgpt
+bindsym $mod+Ctrl+g workspace number 17:G; exec ~/bin/is_workspace_empty && gtk-launch chatgpt-web
 bindsym $mod+Shift+Ctrl+g move container to workspace number 17:G; workspace number 17
 
 bindsym $mod+Ctrl+h workspace number 18:H
