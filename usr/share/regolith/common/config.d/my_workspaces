@@ -41,7 +41,7 @@ bindsym $mod+Ctrl+b workspace number 12:B; exec ~/bin/is_workspace_empty && goog
 bindsym $mod+Shift+Ctrl+b move container to workspace number 12:B; workspace number 12
 bindsym $mod+Shift+b exec google-chrome --new-window
 
-bindsym $mod+Ctrl+c workspace number 13:C; exec ~/bin/is_workspace_empty && gtk-launch mail
+bindsym $mod+Ctrl+c workspace number 13:C; exec ~/bin/is_workspace_empty && gtk-launch calendar
 bindsym $mod+Shift+Ctrl+c move container to workspace number 13:C; workspace number 13
 
 bindsym $mod+Ctrl+d workspace number 14:D; exec ~/bin/is_workspace_empty && code
