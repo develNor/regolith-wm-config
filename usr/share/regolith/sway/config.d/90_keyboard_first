@@ -20,15 +20,17 @@ bindsym $mod+Shift+y exec sh -c 'if [ -x "$HOME/.local/bin/wl-kbptr" ]; then "$H
 
 # Shortcut sheet (general_ubuntu-setups: desktop-setup/shortcut-sheet.md): a searchable page of all shortcuts.
 #
-# Both keys name the physical key right of 0 (ß, with Shift ?): --to-code binds the key, not the
-# character, so they hold on any layout.  Super+ß-key replaces Regolith's keybinding viewer
-# (20_ilia binds the same `--to-code $mod+question`; this file is read later, and sway lets the later
-# binding overwrite it): the sheet lists the same `##` comments plus workspaces, desks and programs.
-# Super+Shift+ß-key opens the sheet at the section of the focused application.
+# Both keys are the physical key right of 0 (ß, with Shift ?; Martin calls it the ß-key).
+# Super+ß-key is the keysym ssharp.  Super+Shift+ß-key replaces Regolith's keybinding viewer: 20_ilia
+# binds `--to-code $mod+question`, sway cannot turn ? into a key code (it sits on the Shift level;
+# `sway --validate -d` logs "Unable to translate bindsym into bindcode"), so that binding stays the
+# keysym ? and fires on Super+Shift+ß-key.  The identical line here is read later and overwrites it
+# ("Overwriting binding" in the log).  The sheet lists every `##` comment the viewer showed, plus
+# workspaces, desks and programs.  Super+Ctrl(+Shift)+ß-key stays workspace ß.
 ## Help // Shortcut sheet: all shortcuts // <Super> ß ##
-bindsym --to-code $mod+question exec ~/bin/shortcut-sheet
+bindsym $mod+ssharp exec ~/bin/shortcut-sheet
 ## Help // Shortcut sheet: this application // <Super><Shift> ß ##
-bindsym --to-code $mod+Shift+question exec ~/bin/shortcut-sheet --app
+bindsym --to-code $mod+question exec ~/bin/shortcut-sheet --app
 # A floating window of its own, centred; the title bar is the handle to drag it by (see 87_desk_prompt).
 # Chrome runs under XWayland, so sway knows it by class; the app_id rule is for a native Wayland window.
 for_window [class="shortcut-sheet"] floating enable, border normal, title_format "Tastenkürzel", resize set 1100 800, move position center
