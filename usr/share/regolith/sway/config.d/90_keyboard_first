@@ -20,14 +20,15 @@ bindsym $mod+Shift+y exec sh -c 'if [ -x "$HOME/.local/bin/wl-kbptr" ]; then "$H
 
 # Shortcut sheet (general_ubuntu-setups: desktop-setup/shortcut-sheet.md): a searchable page of all shortcuts.
 #
-# Super+? is Super+Shift+ß on the German layout.  Regolith's own binding for the keybinding viewer
-# (20_ilia: `bindsym --to-code $mod+question`) resolves ? to the ß key without its Shift and so does
-# not fire on Super+?; this one does.  Super+Alt+? (Super+Alt+Shift+ß) opens the sheet at the section
-# of the focused application.  Super+Ctrl+Shift+ß is taken (carry a window to workspace ß).
-## Help // Shortcut sheet: all shortcuts // <Super><Shift> ß ##
-bindsym $mod+Shift+ssharp exec ~/bin/shortcut-sheet
-## Help // Shortcut sheet: this application // <Super><Alt><Shift> ß ##
-bindsym $mod+$alt+Shift+ssharp exec ~/bin/shortcut-sheet --app
+# Both keys name the physical key right of 0 (ß, with Shift ?): --to-code binds the key, not the
+# character, so they hold on any layout.  Super+ß-key replaces Regolith's keybinding viewer
+# (20_ilia binds the same `--to-code $mod+question`; this file is read later, and sway lets the later
+# binding overwrite it): the sheet lists the same `##` comments plus workspaces, desks and programs.
+# Super+Shift+ß-key opens the sheet at the section of the focused application.
+## Help // Shortcut sheet: all shortcuts // <Super> ß ##
+bindsym --to-code $mod+question exec ~/bin/shortcut-sheet
+## Help // Shortcut sheet: this application // <Super><Shift> ß ##
+bindsym --to-code $mod+Shift+question exec ~/bin/shortcut-sheet --app
 # A floating window of its own, centred; the title bar is the handle to drag it by (see 87_desk_prompt).
 # Chrome runs under XWayland, so sway knows it by class; the app_id rule is for a native Wayland window.
 for_window [class="shortcut-sheet"] floating enable, border normal, title_format "Tastenkürzel", resize set 1100 800, move position center
