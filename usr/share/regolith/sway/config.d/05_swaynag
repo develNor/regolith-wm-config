@@ -1,0 +1,4 @@
+# Every swaynag sway starts (config errors and warnings after a reload) goes through swaynag-logged,
+# which keeps the detailed message in ~/.local/state/sway/swaynag/: sway logs warnings nowhere else
+# (general_ubuntu-setups: desktop-setup/config/bin/swaynag-logged).
+swaynag_command ~/bin/swaynag-logged
