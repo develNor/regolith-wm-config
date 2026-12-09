@@ -6,8 +6,12 @@
 #
 # Ptyxis keeps the -T title as the prefix of the window's title while the shell runs. Sway runs a
 # criterion again when a window changes its title (at most once per window), so the rule holds even
-# where the title arrives after the window is mapped. `border normal` gives it a title bar to drag it
-# by; Regolith's `for_window [floating] border pixel` would take it away again, hence the second rule
-# after it, as for the prompt (87_desk_prompt).
-for_window [app_id="^org\.gnome\.Ptyxis$" title="^Befehl: "] floating enable, border normal, resize set 1100 650, move position center
-for_window [app_id="^org\.gnome\.Ptyxis$" title="^Befehl: " floating] border normal
+# where the title arrives after the window is mapped.
+#
+# No sway title bar: ptyxis draws its own header bar (GTK4 client-side decoration) with the same
+# title, and that header is the handle to drag the window by. `border normal` stacked a second,
+# identical title above it (Martin, 2026-12-09: two headers with the same content). The window gets
+# Regolith's floating border instead, set again after the window floats: Regolith's
+# `for_window [floating]` rule (40_default-style) runs before this one turns the window floating.
+for_window [app_id="^org\.gnome\.Ptyxis$" title="^Befehl: "] floating enable, border pixel 1, resize set 1100 650, move position center
+for_window [app_id="^org\.gnome\.Ptyxis$" title="^Befehl: " floating] border pixel 1
