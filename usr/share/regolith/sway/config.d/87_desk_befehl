@@ -1,0 +1,13 @@
+# "Im Terminal ausführen" on a desk card (tks-seat_ubuntu-setup, bin/agent-desk, open_command_overlay):
+# the terminal that runs the card's one-liner opens as a ptyxis window titled "Befehl: <question>"
+# on the workspace Martin clicked on, and floats there, centered, over the desk page. He reads the
+# output, closes the window, and the focus is back on the page; no trip to workspace T and back
+# (Martin, 2026-12-09). Sessions the desk opens in a terminal keep going to T, tiled.
+#
+# Ptyxis keeps the -T title as the prefix of the window's title while the shell runs. Sway runs a
+# criterion again when a window changes its title (at most once per window), so the rule holds even
+# where the title arrives after the window is mapped. `border normal` gives it a title bar to drag it
+# by; Regolith's `for_window [floating] border pixel` would take it away again, hence the second rule
+# after it, as for the prompt (87_desk_prompt).
+for_window [app_id="^org\.gnome\.Ptyxis$" title="^Befehl: "] floating enable, border normal, resize set 1100 650, move position center
+for_window [app_id="^org\.gnome\.Ptyxis$" title="^Befehl: " floating] border normal
