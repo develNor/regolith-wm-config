@@ -12,3 +12,7 @@ for_window [class="local-page-karte"] floating enable, border normal, title_form
 for_window [app_id="local-page-karte"] floating enable, border normal, title_format "Karte · Super+q schließen", resize set 1000 760, move position center
 for_window [class="local-page-karte" floating] border normal
 for_window [app_id="local-page-karte" floating] border normal
+# The Matrix mini reader (Super+. on an Element notice, tks-seat_ubuntu-setup/bin/matrix-mini-reader): a
+# native GTK3 window, app_id matrix-mini-reader, title = room name. Same treatment as the card.
+for_window [app_id="^matrix-mini-reader$"] floating enable, border normal, title_format "%title · Super+q schließen", resize set 900 600, move position center
+for_window [app_id="^matrix-mini-reader$" floating] border normal
