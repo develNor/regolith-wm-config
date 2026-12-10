@@ -8,6 +8,12 @@
 # hint: ,=comma. The action does not close it in dunst; the close makes it a click.
 bindsym $mod+comma exec --no-startup-id sh -c 'dunstctl action 0 && dunstctl close'
 
+## Notification // Overlay: open it floating here // <> . ##
+# Super+. (Regolith's swap focus is on Mod3+period). FZI mail and desk cards open as a floating window
+# on this workspace instead of switching (the script leaves a marker for them, then acts as Super+,);
+# any other notice is opened as with Super+,. Super+q closes the overlay.
+bindsym $mod+period exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/notification-overlay
+
 ## Notification // Close // <> m ##
 bindsym $mod+m exec --no-startup-id dunstctl close
 

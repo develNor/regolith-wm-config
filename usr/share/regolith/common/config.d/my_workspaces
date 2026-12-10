@@ -62,7 +62,7 @@ bindsym $mod+Ctrl+Mod1+g move container to workspace number 17:G; workspace --no
 bindsym $mod+Ctrl+h workspace number 18:H
 bindsym $mod+Ctrl+Mod1+h move container to workspace number 18:H; workspace --no-auto-back-and-forth number 18
 
-assign [class="^local-page-(?!agents$|prompt$)"] workspace number 19:I
+assign [class="^local-page-(?!agents$|prompt$|karte$)"] workspace number 19:I
 bindsym $mod+Ctrl+i workspace number 19:I; exec ~/bin/is_workspace_empty '19:I' && ~/bin/local-page desks
 bindsym $mod+Ctrl+Mod1+i move container to workspace number 19:I; workspace --no-auto-back-and-forth number 19
 bindsym $mod+Shift+i workspace number 19:I; exec ~/bin/local-page desks

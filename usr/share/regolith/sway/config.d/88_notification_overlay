@@ -1,0 +1,14 @@
+# The notification overlay (Super+. on a desk-card notice, README.md "Notifications" in
+# general_ubuntu-setups desktop-setup): `local-page karte --route <route>` opens the card as a Chrome app
+# window on the current workspace. The window is `local-page-karte`, a Chrome app window under
+# XWayland: sway knows it by its class. The app_id rule is for a native Wayland window.
+# Floating, centred, not sticky: it belongs to the workspace it was opened on. Super+q closes it like any
+# window. `border normal` gives it the title bar, which says how to close it; Regolith's
+# `for_window [floating] border pixel` (40_default-style) fires again when the window turns floating or
+# changes its title, so the rules with `floating` come after it (as for 87_desk_prompt).
+# The mail overlay has no rule here: its window has the app_id of the main mail window and is floated
+# by con id (config/bin/float-new-window).
+for_window [class="local-page-karte"] floating enable, border normal, title_format "Karte · Super+q schließen", resize set 1000 760, move position center
+for_window [app_id="local-page-karte"] floating enable, border normal, title_format "Karte · Super+q schließen", resize set 1000 760, move position center
+for_window [class="local-page-karte" floating] border normal
+for_window [app_id="local-page-karte" floating] border normal
