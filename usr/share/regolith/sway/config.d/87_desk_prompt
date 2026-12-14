@@ -17,9 +17,16 @@
 # Hidden and shown on the same screen, the window keeps the place it was dragged to.
 # `title_format "Prompt"`: the title bar names the window, not the page's title (the Leitstand's,
 # with its count of open cards, "(2) Leitstand").
+#
+# Super+Shift+P opens a further prompt window (`desk-prompt --neu`, `local-page prompt-neu`, class
+# `local-page-prompt-neu`) with a draft of its own, as Super+Shift+T opens a terminal. It is a
+# normal tiled window: no rule here floats it, which is why the class criteria below are anchored
+# (sway reads them as regular expressions, and `local-page-prompt` also matches the longer class).
 ## Launch // Prompt to the front (again: away) // <> p ##
 bindsym $mod+p exec ~/bin/desk-prompt
-for_window [class="local-page-prompt"] floating enable, sticky enable, border normal, title_format "Prompt", resize set 1100 720, move position center
-for_window [app_id="local-page-prompt"] floating enable, sticky enable, border normal, title_format "Prompt", resize set 1100 720, move position center
-for_window [class="local-page-prompt" floating] border normal
-for_window [app_id="local-page-prompt" floating] border normal
+## Launch // Another prompt window // <Shift> p ##
+bindsym $mod+Shift+p exec ~/bin/desk-prompt --neu
+for_window [class="^local-page-prompt$"] floating enable, sticky enable, border normal, title_format "Prompt", resize set 1100 720, move position center
+for_window [app_id="^local-page-prompt$"] floating enable, sticky enable, border normal, title_format "Prompt", resize set 1100 720, move position center
+for_window [class="^local-page-prompt$" floating] border normal
+for_window [app_id="^local-page-prompt$" floating] border normal
