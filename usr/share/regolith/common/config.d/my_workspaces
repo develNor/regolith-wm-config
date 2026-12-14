@@ -106,7 +106,7 @@ bindsym $mod+Ctrl+s workspace number 29:S; exec ~/bin/is_workspace_empty '29:S' 
 bindsym $mod+Ctrl+Mod1+s move container to workspace number 29:S; workspace --no-auto-back-and-forth number 29
 bindsym $mod+Shift+s exec gnome-control-center
 
-bindsym $mod+Ctrl+t workspace number 30:T; exec ~/bin/is_workspace_empty '30:T' && ptyxis
+bindsym $mod+Ctrl+t workspace number 30:T; exec ~/bin/is_workspace_empty '30:T' && ptyxis --new-window
 bindsym $mod+Ctrl+Mod1+t move container to workspace number 30:T; workspace --no-auto-back-and-forth number 30
 bindsym $mod+Shift+t exec ptyxis --new-window
 
