@@ -1,10 +1,10 @@
 ########################################################################################
 # dunst
 ########################################################################################
-# The keys act on the notification on screen: dunst shows one at a time, the newest
-# (general_ubuntu-setups desktop-setup/config/dunst/dunstrc), and its last line names them.
-# Super+minus (hide) and Super+plus (overview) are not here: tap and hold need key releases, which
-# only sway delivers cleanly (i3/X11 autorepeat sends release pairs), so they live in the sway
+# The keys act on the top notification of the stack, the newest (dunst shows up to 8, newest on
+# top; general_ubuntu-setups desktop-setup/config/dunst/dunstrc).
+# Super+minus (hide) is not here: tap and hold need key releases, which
+# only sway delivers cleanly (i3/X11 autorepeat sends release pairs), so it lives in the sway
 # partial sway/config.d/88_notification_peek.
 
 ## Notification // Open (run its action) // <> , ##
