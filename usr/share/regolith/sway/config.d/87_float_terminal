@@ -1,0 +1,15 @@
+# Super+T opens a NEW Ptyxis window that floats, centered, on the workspace you are on (Martin,
+# 2026-12-14: like the global prompt on Super+P, but a new terminal each press: no toggle, not
+# sticky). Super+Shift+T stays the new tiled terminal (my_workspaces_wayland). The old Super+T,
+# the focus toggle, is parked (wm.binding.focus_toggle in Xresources); Super+Tab still jumps back
+# and forth between the floating terminal and the window under it.
+#
+# ptyxis-window starts it (one window on a cold start too); -T keeps "Schwebend: " as the prefix of
+# the window's title while the shell runs, as for "Befehl: " in 87_desk_befehl, whose comments give
+# the reasons for the rules below: sway runs a criterion again when the title arrives after the
+# window is mapped; no sway title bar (ptyxis draws its own header); the second rule puts Regolith's
+# floating border back after the window has turned floating.
+## Launch // Floating terminal here // <> t ##
+bindsym $mod+t exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/ptyxis-window -T "Schwebend: Terminal"
+for_window [app_id="^org\.gnome\.Ptyxis$" title="^Schwebend: "] floating enable, border pixel 1, resize set 1100 650, move position center
+for_window [app_id="^org\.gnome\.Ptyxis$" title="^Schwebend: " floating] border pixel 1
