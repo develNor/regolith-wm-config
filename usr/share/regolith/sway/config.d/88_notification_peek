@@ -1,0 +1,18 @@
+###############################################################################
+# Notifications: hide and overview on a key
+###############################################################################
+
+# Tap or hold (general_ubuntu-setups desktop-setup/config/bin/notification-peek, README.md
+# "Notifications"): a tap keeps the state for its time (hide 60 s, overview 15 s) or ends it at the
+# next press, a hold lasts as long as the key is down. The release is a binding of its own, and
+# --no-repeat keeps the key's autorepeat from sending presses. Sway only: i3/X11 autorepeat sends
+# release pairs, so the keys are not in common/config.d (where the other notification keys are,
+# my_dunst). Super+minus and Super+plus were the window gaps (35_gaps), parked in Xresources.
+
+## Notification // Hide (tap: 1 min, hold: while held) // <> - ##
+bindsym --no-repeat $mod+minus exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/notification-peek hide press
+bindsym --release $mod+minus exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/notification-peek hide release
+
+## Notification // Overview: all at once (tap: 15 s, hold: while held) // <> + ##
+bindsym --no-repeat $mod+plus exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/notification-peek overview press
+bindsym --release $mod+plus exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/notification-peek overview release

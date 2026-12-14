@@ -3,6 +3,9 @@
 ########################################################################################
 # The keys act on the notification on screen: dunst shows one at a time, the newest
 # (general_ubuntu-setups desktop-setup/config/dunst/dunstrc), and its last line names them.
+# Super+minus (hide) and Super+plus (overview) are not here: tap and hold need key releases, which
+# only sway delivers cleanly (i3/X11 autorepeat sends release pairs), so they live in the sway
+# partial sway/config.d/88_notification_peek.
 
 ## Notification // Open (run its action) // <> , ##
 # hint: ,=comma. The action does not close it in dunst; the close makes it a click.
