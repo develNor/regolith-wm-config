@@ -1,8 +1,7 @@
 # Super+T opens a NEW Ptyxis window that floats, centered, on the workspace you are on (Martin,
 # 2026-12-14: like the global prompt on Super+P, but a new terminal each press: no toggle, not
 # sticky). Super+Shift+T stays the new tiled terminal (my_workspaces_wayland). The old Super+T,
-# the focus toggle, is parked (wm.binding.focus_toggle in Xresources); Super+Tab still jumps back
-# and forth between the floating terminal and the window under it.
+# the focus toggle between floating and tiled windows, moved to Super+U (40_workspace-config).
 #
 # ptyxis-float starts it and floats it by container id (float-new-window, app_id org.gnome.Ptyxis,
 # border pixel 1: Ptyxis draws its own header). Not by window title: Ptyxis does not keep -T as a

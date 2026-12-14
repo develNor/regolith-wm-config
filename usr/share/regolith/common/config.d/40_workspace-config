@@ -30,8 +30,8 @@ bindsym $mod+$wm.binding.float_toggle floating toggle
 set_from_resource $wm.binding.move_scratchpad wm.binding.move_scratchpad odiaeresis
 bindsym $mod+$wm.binding.move_scratchpad move to scratchpad
 
-## Modify // Tile/Float Focus Toggle // <> t ##
-set_from_resource $wm.binding.focus_toggle wm.binding.focus_toggle t
+## Modify // Tile/Float Focus Toggle // <> u ##
+set_from_resource $wm.binding.focus_toggle wm.binding.focus_toggle u
 bindsym $mod+$wm.binding.focus_toggle focus mode_toggle
 
 ## Modify // Window Layout Mode // <> s ##
