@@ -13,3 +13,12 @@
 titlebar_border_thickness 2
 titlebar_padding 10 5
 title_align center
+
+# A single window never gets a tab (Martin, 2026-12-14): a tabbed or stacked container with one
+# child draws no title bar, on every workspace and also when such a container sits inside a split.
+# `--i3` is sway's flag for exactly that (sway(5), hide_edge_borders); `none` repeats the edge
+# setting of 40_default-style (Xresources wm.hide.edge.borders), which this line overrides because
+# user partials load after Regolith's. Floating windows are not in a tabbed container and keep
+# their title bar (the global prompt). sway only: i3 rejects `--i3`, so the flag cannot go into the
+# shared Xresources value.
+hide_edge_borders --i3 none
