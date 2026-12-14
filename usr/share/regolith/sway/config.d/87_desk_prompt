@@ -3,11 +3,8 @@
 # the focus, so the prompt can propose its desk. The window is `local-page prompt`, a Chrome app
 # window under XWayland: sway knows it by its class. The app_id rule is for a native Wayland window.
 #
-# The same window can also be tiled on workspace P: Super+Ctrl+P (common/config.d/my_workspaces,
-# from workspaces.json) runs `desk-prompt --workspace`, which tiles it there with
-# `floating disable, sticky disable`. The rules below float it once, at map: sway runs each
-# criterion at most once per window, so a tiled prompt stays tiled, and when Super+P brings it
-# back as overlay desk-prompt sets floating, sticky, size, place and title bar itself.
+# The rules below float the window once, at map; desk-prompt sets floating, sticky, size, place and
+# title bar itself whenever it brings the window to another workspace.
 #
 # `border normal` gives it sway's title bar, the handle to drag it by: Chrome draws none for it
 # (the profile asks for the system title bar) and Regolith gives floating windows only the pixel
@@ -19,12 +16,13 @@
 # with its count of open cards, "(2) Leitstand").
 #
 # Super+Shift+P opens a further prompt window (`desk-prompt --neu`, `local-page prompt-neu`, class
-# `local-page-prompt-neu`) with a draft of its own, as Super+Shift+T opens a terminal. It is a
-# normal tiled window: no rule here floats it, which is why the class criteria below are anchored
-# (sway reads them as regular expressions, and `local-page-prompt` also matches the longer class).
-## Launch // Prompt to the front (again: away) // <> p ##
+# `local-page-prompt-neu`) with a draft of its own, as Super+Shift+T opens a terminal; Super+Ctrl+P
+# (workspace P) opens one when P has none. It is a normal tiled window: no rule here floats it, which
+# is why the class criteria below are anchored (sway reads them as regular expressions, and
+# `local-page-prompt` also matches the longer class).
+## Launch // Prompt here (again: away) // <> p ##
 bindsym $mod+p exec ~/bin/desk-prompt
-## Launch // Another prompt window // <Shift> p ##
+## Launch // New prompt window // <Shift> p ##
 bindsym $mod+Shift+p exec ~/bin/desk-prompt --neu
 for_window [class="^local-page-prompt$"] floating enable, sticky enable, border normal, title_format "Prompt", resize set 1100 720, move position center
 for_window [app_id="^local-page-prompt$"] floating enable, sticky enable, border normal, title_format "Prompt", resize set 1100 720, move position center
