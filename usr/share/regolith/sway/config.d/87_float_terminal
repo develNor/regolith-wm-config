@@ -4,12 +4,9 @@
 # the focus toggle, is parked (wm.binding.focus_toggle in Xresources); Super+Tab still jumps back
 # and forth between the floating terminal and the window under it.
 #
-# ptyxis-window starts it (one window on a cold start too); -T keeps "Schwebend: " as the prefix of
-# the window's title while the shell runs, as for "Befehl: " in 87_desk_befehl, whose comments give
-# the reasons for the rules below: sway runs a criterion again when the title arrives after the
-# window is mapped; no sway title bar (ptyxis draws its own header); the second rule puts Regolith's
-# floating border back after the window has turned floating.
+# ptyxis-float starts it and floats it by container id (float-new-window, app_id org.gnome.Ptyxis,
+# border pixel 1: Ptyxis draws its own header). Not by window title: Ptyxis does not keep -T as a
+# title prefix, the shell overwrites the title within milliseconds, so a title rule is a race and
+# the window stayed tiled.
 ## Launch // Floating terminal here // <> t ##
-bindsym $mod+t exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/ptyxis-window -T "Schwebend: Terminal"
-for_window [app_id="^org\.gnome\.Ptyxis$" title="^Schwebend: "] floating enable, border pixel 1, resize set 1100 650, move position center
-for_window [app_id="^org\.gnome\.Ptyxis$" title="^Schwebend: " floating] border pixel 1
+bindsym $mod+t exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/ptyxis-float
