@@ -136,7 +136,6 @@ assign [class=Zathura] workspace number 36:Z
 bindsym $mod+Ctrl+z workspace number 36:Z
 bindsym $mod+Ctrl+Mod1+z move container to workspace number 36:Z; workspace --no-auto-back-and-forth number 36
 
-assign [class="^Notesnook$"] workspace number 37:Ä
 bindsym $mod+Ctrl+adiaeresis workspace number 37:Ä
 bindsym $mod+Ctrl+Mod1+adiaeresis move container to workspace number 37:Ä; workspace --no-auto-back-and-forth number 37
 
@@ -161,6 +160,7 @@ bindsym $mod+Ctrl+Mod1+comma move container to workspace number 43:,; workspace 
 bindsym $mod+Ctrl+minus workspace number 44:-
 bindsym $mod+Ctrl+Mod1+minus move container to workspace number 44:-; workspace --no-auto-back-and-forth number 44
 
+assign [class="^Notesnook$"] workspace number 45:.
 bindsym $mod+Ctrl+period workspace number 45:.
 bindsym $mod+Ctrl+Mod1+period move container to workspace number 45:.; workspace --no-auto-back-and-forth number 45
 
