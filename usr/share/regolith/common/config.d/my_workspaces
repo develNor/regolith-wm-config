@@ -84,7 +84,6 @@ bindsym $mod+Ctrl+m workspace number 23:M; exec ~/bin/is_workspace_empty '23:M' 
 bindsym $mod+Ctrl+Mod1+m move container to workspace number 23:M; workspace --no-auto-back-and-forth number 23
 
 assign [class=obsidian] workspace number 24:N
-assign [class="^Notesnook$"] workspace number 24:N
 bindsym $mod+Ctrl+n workspace number 24:N; exec ~/bin/is_workspace_empty '24:N' && obsidian
 bindsym $mod+Ctrl+Mod1+n move container to workspace number 24:N; workspace --no-auto-back-and-forth number 24
 
@@ -137,6 +136,7 @@ assign [class=Zathura] workspace number 36:Z
 bindsym $mod+Ctrl+z workspace number 36:Z
 bindsym $mod+Ctrl+Mod1+z move container to workspace number 36:Z; workspace --no-auto-back-and-forth number 36
 
+assign [class="^Notesnook$"] workspace number 37:Ä
 bindsym $mod+Ctrl+adiaeresis workspace number 37:Ä
 bindsym $mod+Ctrl+Mod1+adiaeresis move container to workspace number 37:Ä; workspace --no-auto-back-and-forth number 37
 
