@@ -44,9 +44,10 @@ bindsym $mod+Shift+b exec google-chrome --new-window
 bindsym $mod+Ctrl+c workspace number 13:C; exec ~/bin/is_workspace_empty '13:C' && gtk-launch calendar
 bindsym $mod+Ctrl+Mod1+c move container to workspace number 13:C; workspace --no-auto-back-and-forth number 13
 
-bindsym $mod+Ctrl+d workspace number 14:D; exec ~/bin/is_workspace_empty '14:D' && code
+assign [class="^local-page-(?!agents$|prompt$|prompt-neu$|karte$)"] workspace number 14:D
+bindsym $mod+Ctrl+d workspace number 14:D; exec ~/bin/is_workspace_empty '14:D' && ~/bin/local-page desks
 bindsym $mod+Ctrl+Mod1+d move container to workspace number 14:D; workspace --no-auto-back-and-forth number 14
-bindsym $mod+Shift+d exec code --new-window
+bindsym $mod+Shift+d workspace number 14:D; exec ~/bin/local-page desks
 
 bindsym $mod+Ctrl+e workspace number 15:E; exec ~/bin/is_workspace_empty '15:E' && gtk-launch mail
 bindsym $mod+Ctrl+Mod1+e move container to workspace number 15:E; workspace --no-auto-back-and-forth number 15
@@ -62,12 +63,12 @@ bindsym $mod+Ctrl+Mod1+g move container to workspace number 17:G; workspace --no
 bindsym $mod+Ctrl+h workspace number 18:H
 bindsym $mod+Ctrl+Mod1+h move container to workspace number 18:H; workspace --no-auto-back-and-forth number 18
 
-assign [class="^local-page-(?!agents$|prompt$|prompt-neu$|karte$)"] workspace number 19:I
-bindsym $mod+Ctrl+i workspace number 19:I; exec ~/bin/is_workspace_empty '19:I' && ~/bin/local-page desks
+bindsym $mod+Ctrl+i workspace number 19:I; exec ~/bin/is_workspace_empty '19:I' && code
 bindsym $mod+Ctrl+Mod1+i move container to workspace number 19:I; workspace --no-auto-back-and-forth number 19
-bindsym $mod+Shift+i workspace number 19:I; exec ~/bin/local-page desks
+bindsym $mod+Shift+i exec code --new-window
 
-bindsym $mod+Ctrl+j workspace number 20:J
+assign [title="Microsoft Teams"] workspace number 20:J
+bindsym $mod+Ctrl+j workspace number 20:J; exec ~/bin/is_workspace_empty '20:J' && gtk-launch ms_teams_fzi
 bindsym $mod+Ctrl+Mod1+j move container to workspace number 20:J; workspace --no-auto-back-and-forth number 20
 
 assign [title=KeePassXC] workspace number 21:K
@@ -83,6 +84,7 @@ bindsym $mod+Ctrl+m workspace number 23:M; exec ~/bin/is_workspace_empty '23:M' 
 bindsym $mod+Ctrl+Mod1+m move container to workspace number 23:M; workspace --no-auto-back-and-forth number 23
 
 assign [class=obsidian] workspace number 24:N
+assign [class="^Notesnook$"] workspace number 24:N
 bindsym $mod+Ctrl+n workspace number 24:N; exec ~/bin/is_workspace_empty '24:N' && obsidian
 bindsym $mod+Ctrl+Mod1+n move container to workspace number 24:N; workspace --no-auto-back-and-forth number 24
 
@@ -114,8 +116,8 @@ assign [title=ActivityWatch] workspace number 31:U
 bindsym $mod+Ctrl+u workspace number 31:U; exec ~/bin/is_workspace_empty '31:U' && gtk-launch activitywatch
 bindsym $mod+Ctrl+Mod1+u move container to workspace number 31:U; workspace --no-auto-back-and-forth number 31
 
-assign [class=Zathura] workspace number 32:V
-bindsym $mod+Ctrl+v workspace number 32:V
+assign [class="Lichtblick"] workspace number 32:V
+bindsym $mod+Ctrl+v workspace number 32:V; exec ~/bin/is_workspace_empty '32:V' && gtk-launch lichtblick_debug
 bindsym $mod+Ctrl+Mod1+v move container to workspace number 32:V; workspace --no-auto-back-and-forth number 32
 
 assign [title="FreeRDP: ids-actros.fzi.de"] workspace number 33:W
@@ -131,8 +133,8 @@ assign [title="YouTube Music"] workspace number 35:Y
 bindsym $mod+Ctrl+y workspace number 35:Y; exec ~/bin/is_workspace_empty '35:Y' && gtk-launch youtube-music
 bindsym $mod+Ctrl+Mod1+y move container to workspace number 35:Y; workspace --no-auto-back-and-forth number 35
 
-assign [class="Lichtblick"] workspace number 36:Z
-bindsym $mod+Ctrl+z workspace number 36:Z; exec ~/bin/is_workspace_empty '36:Z' && gtk-launch lichtblick_debug
+assign [class=Zathura] workspace number 36:Z
+bindsym $mod+Ctrl+z workspace number 36:Z
 bindsym $mod+Ctrl+Mod1+z move container to workspace number 36:Z; workspace --no-auto-back-and-forth number 36
 
 bindsym $mod+Ctrl+adiaeresis workspace number 37:Ä
@@ -147,8 +149,7 @@ bindsym $mod+Ctrl+Mod1+udiaeresis move container to workspace number 39:Ü; work
 bindsym $mod+Ctrl+ssharp workspace number 40:ß
 bindsym $mod+Ctrl+Mod1+ssharp move container to workspace number 40:ß; workspace --no-auto-back-and-forth number 40
 
-assign [title="Microsoft Teams"] workspace number 41:#
-bindsym $mod+Ctrl+numbersign workspace number 41:#; exec ~/bin/is_workspace_empty '41:#' && gtk-launch ms_teams_fzi
+bindsym $mod+Ctrl+numbersign workspace number 41:#
 bindsym $mod+Ctrl+Mod1+numbersign move container to workspace number 41:#; workspace --no-auto-back-and-forth number 41
 
 bindsym $mod+Ctrl+plus workspace number 42:*; exec ~/bin/is_workspace_empty '42:*' && ~/bin/claude-window
