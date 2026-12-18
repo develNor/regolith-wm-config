@@ -2,7 +2,7 @@
 # Tab look (general_ubuntu-setups: desktop-setup/window-manager-26.04.md, "Tabs")
 ###############################################################################
 
-# Tabbed workspaces (I, the desks) must show at a glance how many tabs are open and which one is
+# Tabbed workspaces (B, D, O, R) must show at a glance how many tabs are open and which one is
 # active. The colours are wm.client.* in desktop-setup/config/regolith3/Xresources: the focused
 # tab is red like the focused workspace in the bar, the tab shown while focus is elsewhere is
 # light grey, the others are dark. This partial adds the shape: every title bar gets a 2 px frame
