@@ -5,6 +5,7 @@ for_window [workspace="^14[: ]"] layout tabbed
 assign [app_id="^chrome-chatgpt[.]com__"] workspace number 17:G
 for_window [workspace="^25[: ]"] layout tabbed
 for_window [workspace="^28[: ]"] layout tabbed
+assign [app_id="^sioyek$"] workspace number 28:R
 assign [app_id="^chrome-claude[.]ai__"] workspace number 42:*
 assign [app_id="^Notesnook$"] workspace number 45:.
 
@@ -86,7 +87,7 @@ bindsym $mod+Ctrl+Shift+n exec --no-startup-id ~/setup/general_ubuntu-setups/des
 bindsym $mod+Ctrl+Shift+o exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '25:O'
 bindsym $mod+Ctrl+Shift+p exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '26:P' --always ~/bin/desk-prompt --workspace
 bindsym $mod+Ctrl+Shift+q exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '27:Q'
-bindsym $mod+Ctrl+Shift+r exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '28:R' --if-empty flatpak run org.kde.okular
+bindsym $mod+Ctrl+Shift+r exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '28:R' --if-empty ~/setup/general_ubuntu-setups/desktop-setup/config/bin/pdf-reader
 bindsym $mod+Ctrl+Shift+s exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '29:S' --if-empty gnome-control-center
 bindsym $mod+Ctrl+Shift+t exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '30:T' --if-empty ~/setup/general_ubuntu-setups/desktop-setup/config/bin/ptyxis-window
 bindsym $mod+Ctrl+Shift+u exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '31:U' --if-empty gtk-launch activitywatch

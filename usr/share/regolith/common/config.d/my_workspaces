@@ -99,9 +99,9 @@ bindsym $mod+Ctrl+q workspace number 27:Q
 bindsym $mod+Ctrl+Mod1+q move container to workspace number 27:Q; workspace --no-auto-back-and-forth number 27
 
 assign [title=Okular] workspace number 28:R
-bindsym $mod+Ctrl+r workspace number 28:R; exec ~/bin/is_workspace_empty '28:R' && flatpak run org.kde.okular
+bindsym $mod+Ctrl+r workspace number 28:R; exec ~/bin/is_workspace_empty '28:R' && ~/setup/general_ubuntu-setups/desktop-setup/config/bin/pdf-reader
 bindsym $mod+Ctrl+Mod1+r move container to workspace number 28:R; workspace --no-auto-back-and-forth number 28
-bindsym $mod+Shift+r exec flatpak run org.kde.okular
+bindsym $mod+Shift+r exec ~/setup/general_ubuntu-setups/desktop-setup/config/bin/pdf-reader
 
 bindsym $mod+Ctrl+s workspace number 29:S; exec ~/bin/is_workspace_empty '29:S' && gnome-control-center
 bindsym $mod+Ctrl+Mod1+s move container to workspace number 29:S; workspace --no-auto-back-and-forth number 29
