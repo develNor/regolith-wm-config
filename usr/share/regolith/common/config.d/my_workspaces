@@ -37,9 +37,9 @@ assign [class=local-page-agents] workspace number 11:A
 bindsym $mod+Ctrl+a workspace number 11:A; exec ~/bin/is_workspace_empty '11:A' && ~/bin/local-page agents
 bindsym $mod+Ctrl+Mod1+a move container to workspace number 11:A; workspace --no-auto-back-and-forth number 11
 
-bindsym $mod+Ctrl+b workspace number 12:B; exec ~/bin/is_workspace_empty '12:B' && google-chrome
+bindsym $mod+Ctrl+b workspace number 12:B; exec ~/bin/is_workspace_empty '12:B' && google-chrome --profile-directory=Default
 bindsym $mod+Ctrl+Mod1+b move container to workspace number 12:B; workspace --no-auto-back-and-forth number 12
-bindsym $mod+Shift+b exec google-chrome --new-window
+bindsym $mod+Shift+b exec google-chrome --profile-directory=Default --new-window
 
 bindsym $mod+Ctrl+c workspace number 13:C; exec ~/bin/is_workspace_empty '13:C' && gtk-launch calendar
 bindsym $mod+Ctrl+Mod1+c move container to workspace number 13:C; workspace --no-auto-back-and-forth number 13

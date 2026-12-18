@@ -66,7 +66,7 @@ bindsym $mod+Ctrl+Shift+8 exec --no-startup-id ~/setup/general_ubuntu-setups/des
 bindsym $mod+Ctrl+Shift+9 exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '9:9'
 bindsym $mod+Ctrl+Shift+0 exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '10:0'
 bindsym $mod+Ctrl+Shift+a exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '11:A' --if-empty ~/bin/local-page agents
-bindsym $mod+Ctrl+Shift+b exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '12:B' --if-empty google-chrome
+bindsym $mod+Ctrl+Shift+b exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '12:B' --if-empty google-chrome --profile-directory=Default
 bindsym $mod+Ctrl+Shift+c exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '13:C' --if-empty gtk-launch calendar
 bindsym $mod+Ctrl+Shift+d exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '14:D' --if-empty ~/bin/local-page desks
 bindsym $mod+Ctrl+Shift+e exec --no-startup-id ~/setup/general_ubuntu-setups/desktop-setup/config/bin/workspace-here '15:E' --if-empty gtk-launch mail
